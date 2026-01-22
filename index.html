@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="contain">
+      <h3>JOKE API </h3><br><br>
+       <form action="" id="joke" onsubmit="getJoke(event)">
+         <div class="form">
+           <div class="select">Select category /categories :</div>
+               <div class="checkbox">
+            <input type="radio" name="categoryMode" value="Any">Any <br>&nbsp;<br>
+
+            <input type="radio" name="categoryMode" value="Custom">Custom :-  &nbsp;
+            <input type="checkbox" name="cat" value="Programming">Programming
+            <input type="checkbox" name="cat" value="Misc">Misc
+            <input type="checkbox" name="cat" value="Dark">Dark
+            <input type="checkbox" name="cat" value="Pun">Pun 
+            <input type="checkbox" name="cat" value="Spooky">Spooky&nbsp;
+            <input type="checkbox" name="cat" value="Christmas">Christmas
+                 </div>
+          </div><br>
+          <div class="form">
+            <div class="select">Select Flags to Blacklist :</div>
+              <div class="div">
+               
+            <input type="checkbox" name="flag" value="nsfw">nsfw 
+            <input type="checkbox" name="flag" value="religious">religious
+            <input type="checkbox" name="flag" value="political">political
+            <input type="checkbox" name="flag" value="racist">racist 
+            <input type="checkbox" name="flag" value="sexist">sexist &nbsp;
+            <input type="checkbox" name="flag" value="explicit">explicit 
+             </div>
+           </div><br>
+
+            <div class="form">
+            <div class="select">Select at least one Joke Type :</div>
+              <div class="radio">
+            <input type="radio" name="type" value="Single">Single &nbsp;
+            <input type="radio" name="type" value="Two Part">Two Part
+             </div>
+            </div><br>
+
+          <div class="form">
+              <div class="select"><label for="Amount of jokes :">Amount of jokes :</label></div>
+
+            <div class="amt"> <input type="number"  id="amount" min="1" max="10" required></div>
+            </div>
+
+            
+        <br>
+        <div class="btn">
+                <button class="button" type="reset">Reset</button> &nbsp;&nbsp;&nbsp;
+                <button  class="button" type="submit">Send Request</button>
+            </div>
+       </form>
+       
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
